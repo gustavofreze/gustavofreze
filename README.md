@@ -4,7 +4,7 @@ I'm a Software Engineer with 8+ years of experience designing and maintaining sc
 and payment environments.
 
 Throughout my career at Visa, PagSeguro International, and Gazin, I’ve specialized in microservices, data pipelines, and
-distributed architectures using PHP, Kotlin, Python, and Go.
+distributed architectures using PHP, Kotlin, Python, Go, and Rust.
 
 Passionate about clean architecture, DDD, and continuous improvement.
 
@@ -14,6 +14,11 @@ Passionate about clean architecture, DDD, and continuous improvement.
 [![PHP](https://img.shields.io/badge/-05122A?logo=php&logoColor=white&style=flat)](https://www.php.net)
 [![Kotlin](https://img.shields.io/badge/-05122A?logo=kotlin&logoColor=white&style=flat)](https://kotlinlang.org)
 [![Python](https://img.shields.io/badge/-05122A?logo=python&logoColor=white&style=flat)](https://www.python.org)
+[![Rust](https://img.shields.io/badge/-05122A?logo=rust&logoColor=white&style=flat)](https://www.rust-lang.org)
+
+[![Claude](https://img.shields.io/badge/-05122A?logo=claude&logoColor=white&style=flat)](https://www.anthropic.com/claude)
+[![Gemini](https://img.shields.io/badge/-05122A?logo=googlegemini&logoColor=white&style=flat)](https://gemini.google.com)
+[![MCP](https://img.shields.io/badge/-05122A?logo=modelcontextprotocol&logoColor=white&style=flat)](https://modelcontextprotocol.io)
 
 [![Poetry](https://img.shields.io/badge/-05122A?logo=poetry&logoColor=white&style=flat)](https://python-poetry.org)
 [![Gradle](https://img.shields.io/badge/-05122A?logo=gradle&logoColor=white&style=flat)](https://docs.gradle.org)
@@ -27,7 +32,7 @@ Passionate about clean architecture, DDD, and continuous improvement.
 
 [![MySQL](https://img.shields.io/badge/-05122A?logo=mysql&logoColor=white&style=flat)](https://www.mysql.com)
 [![MongoDB](https://img.shields.io/badge/-05122A?logo=mongodb&logoColor=white&style=flat)](https://www.mongodb.com)
-[![PosterSQL](https://img.shields.io/badge/-05122A?logo=postgresql&logoColor=white&style=flat)](https://www.postgresql.org)
+[![PostgreSQL](https://img.shields.io/badge/-05122A?logo=postgresql&logoColor=white&style=flat)](https://www.postgresql.org)
 [![Kafka](https://img.shields.io/badge/-05122A?logo=apache-kafka&logoColor=white&style=flat)](https://kafka.apache.org)
 [![Trino](https://img.shields.io/badge/-05122A?logo=trino&logoColor=white&style=flat)](https://trino.io)
 [![Databricks](https://img.shields.io/badge/-05122A?logo=databricks&logoColor=white&style=flat)](https://www.databricks.com)
